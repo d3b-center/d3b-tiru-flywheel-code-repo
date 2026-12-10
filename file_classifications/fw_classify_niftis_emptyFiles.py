@@ -9,11 +9,12 @@
 # fw_projects=['Corsica']
 fw_projects=['Ependymoma','DIPG']
 
+import os
 import flywheel
 from datetime import datetime
 
 ## Access the flywheel client for your instance
-fw = flywheel.Client('chop.flywheel.io:7NDu1QVmIawEWQvczj') # d3b dev
+fw = flywheel.Client(os.getenv('FW_API_KEY')) # d3b dev
 
 ## Load project
 # 
